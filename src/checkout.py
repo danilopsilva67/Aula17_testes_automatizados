@@ -1,4 +1,5 @@
 """
+Alteração para teste 1
 Módulo de Checkout do E-Commerce
 Responsável pelo cálculo de valores finais, cupons e taxas de frete.
 """
