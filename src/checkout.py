@@ -28,6 +28,9 @@ def calcular_valor_final(valor_compra: float, cupom: str = None, e_vip: bool = F
             raise ValueError("O cupom informado esta expirado.")
         else:
             raise ValueError("Cupom invalido.")
+        elif cupom_limpo == "BLACK30":
+             desconto = 0.30
+
 
 
     valor_com_desconto = valor_compra * (1 - desconto)
