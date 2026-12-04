@@ -35,6 +35,11 @@ def test_cupom_invalido_levanta_value_error():
     with pytest.raises(ValueError, match="Cupom invalido."):
         calcular_valor_final(100.0, "CUPOM_QUE_NAO_EXISTE", False)
 
+def test_cupom_black_friday():
+    # R$ 100.00 com 30% de desconto = R$ 70.00 + R$ 20.00 frete = R$ 90.00
+    assert calcular_valor_final(100.0, cupom="BLACK30") == 90.00
+
+
 
 # Teste Parametrizado (Análise de Valor Limite e Combinações)
 @pytest.mark.parametrize("valor, cupom, vip, esperado", [
